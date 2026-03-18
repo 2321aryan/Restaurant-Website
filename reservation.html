@@ -1,0 +1,210 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Reserve a table at Lumière for fine dining, family dinners, and romantic dates.">
+    <title>Reservation | Lumière</title>
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,600;0,700;1,400&family=Poppins:wght@300;400;500;600&display=swap" rel="stylesheet">
+    <!-- Font Awesome -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <!-- Custom CSS -->
+    <link rel="stylesheet" href="style.css">
+    <style>
+        .reservation-content { padding: 8rem 0; }
+        .res-container { display: grid; grid-template-columns: 1fr 1fr; gap: 4rem; align-items: start; }
+        .res-info { background-color: var(--bg-alt); padding: 4rem 3rem; border-radius: 8px; border: 1px solid rgba(255,255,255,0.05); }
+        .res-form-wrapper { background-color: var(--bg-card); padding: 4rem 3rem; border-radius: 8px; box-shadow: 0 10px 40px rgba(0,0,0,0.5); border-top: 4px solid var(--primary-color); }
+        .form-row { display: grid; grid-template-columns: 1fr 1fr; gap: 1.5rem; }
+        .form-label { display: block; margin-bottom: 0.5rem; font-weight: 500; color: var(--text-light); }
+        .info-list { margin-top: 2rem; list-style: none; }
+        .info-list li { margin-bottom: 1.5rem; display: flex; align-items: flex-start; gap: 15px; }
+        .info-list i { font-size: 1.5rem; color: var(--primary-color); }
+        .info-list h4 { margin-bottom: 0.2rem; font-family: var(--font-body); font-size: 1.1rem; }
+        .info-list p { margin: 0; font-size: 0.95rem; }
+        @media (max-width: 992px) { .res-container { grid-template-columns: 1fr; } .form-row { grid-template-columns: 1fr; } }
+    </style>
+</head>
+<body>
+
+    <!-- Navigation -->
+    <header class="navbar" id="navbar">
+        <div class="container nav-container">
+            <a href="index.html" class="logo">Lumière</a>
+            <nav class="nav-links">
+                <ul class="nav-list">
+                    <li class="nav-item"><a href="index.html" class="nav-link">Home</a></li>
+                    <li class="nav-item"><a href="menu.html" class="nav-link">Menu</a></li>
+                    <li class="nav-item"><a href="about.html" class="nav-link">About</a></li>
+                    <li class="nav-item"><a href="gallery.html" class="nav-link">Gallery</a></li>
+                    <li class="nav-item"><a href="contact.html" class="nav-link">Contact</a></li>
+                </ul>
+            </nav>
+            <div class="nav-actions">
+                <a href="reservation.html" class="btn btn-outline nav-btn active">Book Table</a>
+                <div class="mobile-menu-toggle" id="mobile-menu-toggle"><i class="fas fa-bars"></i></div>
+            </div>
+        </div>
+    </header>
+
+    <!-- Page Header -->
+    <section class="page-header" style="background-image: url('images/ambiance.png');">
+        <div class="container text-center">
+            <h1 class="page-title">Book a Table</h1>
+            <div class="breadcrumb">Home / Reservation</div>
+        </div>
+    </section>
+
+    <!-- Reservation Section -->
+    <section class="reservation-content">
+        <div class="container res-container">
+            
+            <div class="res-info">
+                <h4 class="section-subtitle">Reservations</h4>
+                <h2 class="section-title left-align mb-4">Secure Your Table</h2>
+                <p>Enjoy a premium dining experience with your family and loved ones. Fill out the form to reserve your table. For same-day reservations or large parties (more than 8 guests), please contact us directly via phone.</p>
+                
+                <ul class="info-list">
+                    <li>
+                        <i class="fas fa-phone-alt"></i>
+                        <div>
+                            <h4>Call Us</h4>
+                            <p>+1 (555) 123-4567</p>
+                        </div>
+                    </li>
+                    <li>
+                        <i class="fas fa-clock"></i>
+                        <div>
+                            <h4>Opening Hours</h4>
+                            <p>Mon-Thu: 11AM - 10PM<br>Fri-Sat: 11AM - 11PM<br>Sun: 10AM - 9PM</p>
+                        </div>
+                    </li>
+                    <li>
+                        <i class="fas fa-map-marker-alt"></i>
+                        <div>
+                            <h4>Location</h4>
+                            <p>123 Culinary Avenue, Food District, NY 10001</p>
+                        </div>
+                    </li>
+                </ul>
+            </div>
+
+            <div class="res-form-wrapper">
+                <h3 class="mb-4" style="font-size: 2rem;">Online Reservation</h3>
+                <div id="form-status" style="display: none;"></div>
+                
+                <form id="reservation-form">
+                    <div class="form-row">
+                        <div class="form-group">
+                            <label class="form-label" for="name">Full Name</label>
+                            <input type="text" id="name" class="form-control" placeholder="Your Name" required>
+                        </div>
+                        <div class="form-group">
+                            <label class="form-label" for="phone">Phone Number</label>
+                            <input type="tel" id="phone" class="form-control" placeholder="Your Phone" required>
+                        </div>
+                    </div>
+                    
+                    <div class="form-row">
+                        <div class="form-group">
+                            <label class="form-label" for="guests">Number of Guests</label>
+                            <select id="guests" class="form-control" required style="appearance: auto;">
+                                <option value="" disabled selected>Select Guests</option>
+                                <option value="1">1 Person</option>
+                                <option value="2">2 People</option>
+                                <option value="3">3 People</option>
+                                <option value="4">4 People</option>
+                                <option value="5">5 People</option>
+                                <option value="6">6 People</option>
+                                <option value="7">7 People</option>
+                                <option value="8">8 People</option>
+                            </select>
+                        </div>
+                        <div class="form-group">
+                            <label class="form-label" for="date">Date</label>
+                            <input type="date" id="date" class="form-control" required>
+                        </div>
+                    </div>
+
+                    <div class="form-group">
+                        <label class="form-label" for="time">Time</label>
+                        <select id="time" class="form-control" required style="appearance: auto;">
+                            <option value="" disabled selected>Select Time</option>
+                            <option value="18:00">06:00 PM</option>
+                            <option value="18:30">06:30 PM</option>
+                            <option value="19:00">07:00 PM</option>
+                            <option value="19:30">07:30 PM</option>
+                            <option value="20:00">08:00 PM</option>
+                            <option value="20:30">08:30 PM</option>
+                            <option value="21:00">09:00 PM</option>
+                        </select>
+                    </div>
+
+                    <div class="form-group">
+                        <label class="form-label" for="message">Special Requests (Optional)</label>
+                        <textarea id="message" class="form-control" placeholder="Anniversary, dietary requirements, etc."></textarea>
+                    </div>
+
+                    <button type="submit" class="btn btn-primary btn-block">Confirm Reservation</button>
+                </form>
+            </div>
+            
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container footer-grid">
+            <div class="footer-col brand-col">
+                <a href="index.html" class="footer-logo">Lumière</a>
+                <p class="footer-about">A premium dining destination offering exquisite culinary creations in a sophisticated and cozy atmosphere.</p>
+                <div class="social-links">
+                    <a href="#"><i class="fab fa-facebook-f"></i></a>
+                    <a href="#"><i class="fab fa-instagram"></i></a>
+                    <a href="#"><i class="fab fa-twitter"></i></a>
+                </div>
+            </div>
+            
+            <div class="footer-col">
+                <h4 class="footer-title">Quick Links</h4>
+                <ul class="footer-links">
+                    <li><a href="index.html">Home</a></li>
+                    <li><a href="menu.html">Our Menu</a></li>
+                    <li><a href="about.html">About Us</a></li>
+                    <li><a href="gallery.html">Gallery</a></li>
+                    <li><a href="reservation.html">Book a Table</a></li>
+                </ul>
+            </div>
+            
+            <div class="footer-col">
+                <h4 class="footer-title">Contact Info</h4>
+                <ul class="footer-contact">
+                    <li><i class="fas fa-map-marker-alt"></i> 123 Culinary Avenue, Food District, NY 10001</li>
+                    <li><i class="fas fa-phone-alt"></i> +1 (555) 123-4567</li>
+                    <li><i class="fas fa-envelope"></i> reservations@lumiererestaurant.com</li>
+                </ul>
+            </div>
+
+            <div class="footer-col">
+                <h4 class="footer-title">Opening Hours</h4>
+                <ul class="footer-hours">
+                    <li><span>Mon - Thu:</span> 11:00 AM - 10:00 PM</li>
+                    <li><span>Fri - Sat:</span> 11:00 AM - 11:00 PM</li>
+                    <li><span>Sunday:</span> 10:00 AM - 9:00 PM</li>
+                </ul>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <div class="container">
+                <p>&copy; 2026 Lumière Restaurant. All Rights Reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- JavaScript -->
+    <script src="script.js"></script>
+</body>
+</html>

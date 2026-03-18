@@ -1,0 +1,176 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Contact Lumière or get directions to our restaurant location. Experience the best dining today.">
+    <title>Contact Us | Lumière</title>
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,600;0,700;1,400&family=Poppins:wght@300;400;500;600&display=swap" rel="stylesheet">
+    <!-- Font Awesome -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <!-- Custom CSS -->
+    <link rel="stylesheet" href="style.css">
+    <style>
+        .contact-container { display: grid; grid-template-columns: 1fr 1fr; gap: 4rem; }
+        .contact-info-boxes { display: grid; grid-template-columns: 1fr; gap: 1.5rem; }
+        .contact-box { background-color: var(--bg-card); padding: 2rem; border-radius: 8px; display: flex; align-items: flex-start; gap: 1.5rem; border: 1px solid rgba(255,255,255,0.05); transition: var(--transition-smooth); }
+        .contact-box:hover { border-color: var(--primary-color); transform: translateY(-5px); }
+        .contact-icon { font-size: 2rem; color: var(--primary-color); background-color: rgba(203, 161, 83, 0.1); width: 60px; height: 60px; border-radius: 50%; display: flex; align-items: center; justify-content: center; flex-shrink: 0; }
+        .contact-box h3 { font-family: var(--font-body); font-size: 1.2rem; margin-bottom: 0.5rem; }
+        .contact-box p { margin: 0; }
+        .map-container { border-radius: 8px; overflow: hidden; height: 100%; min-height: 400px; box-shadow: 0 10px 40px rgba(0,0,0,0.5); }
+        
+        .whatsapp-btn { display: inline-flex; align-items: center; gap: 10px; background-color: #25D366; color: white; padding: 12px 25px; border-radius: 4px; font-weight: 500; margin-top: 1rem; transition: var(--transition-smooth); }
+        .whatsapp-btn:hover { background-color: #128C7E; color: white; transform: translateY(-3px); }
+        .call-btn { display: inline-flex; align-items: center; gap: 10px; background-color: var(--primary-color); color: var(--bg-darker); padding: 12px 25px; border-radius: 4px; font-weight: 600; margin-top: 1rem; transition: var(--transition-smooth); }
+        .call-btn:hover { background-color: transparent; color: var(--primary-color); border: 2px solid var(--primary-color); margin-top: calc(1rem - 2px); padding: 10px 23px; transform: translateY(-3px); }
+
+        @media (max-width: 992px) { .contact-container { grid-template-columns: 1fr; } .map-container { height: 400px; } }
+    </style>
+</head>
+<body>
+
+    <!-- Navigation -->
+    <header class="navbar" id="navbar">
+        <div class="container nav-container">
+            <a href="index.html" class="logo">Lumière</a>
+            <nav class="nav-links">
+                <ul class="nav-list">
+                    <li class="nav-item"><a href="index.html" class="nav-link">Home</a></li>
+                    <li class="nav-item"><a href="menu.html" class="nav-link">Menu</a></li>
+                    <li class="nav-item"><a href="about.html" class="nav-link">About</a></li>
+                    <li class="nav-item"><a href="gallery.html" class="nav-link">Gallery</a></li>
+                    <li class="nav-item"><a href="contact.html" class="nav-link active">Contact</a></li>
+                </ul>
+            </nav>
+            <div class="nav-actions">
+                <a href="reservation.html" class="btn btn-outline nav-btn">Book Table</a>
+                <div class="mobile-menu-toggle" id="mobile-menu-toggle"><i class="fas fa-bars"></i></div>
+            </div>
+        </div>
+    </header>
+
+    <!-- Page Header -->
+    <section class="page-header" style="background-image: url('images/ambiance.png');">
+        <div class="container text-center">
+            <h1 class="page-title">Contact Us</h1>
+            <div class="breadcrumb">Home / Contact</div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section class="contact-section">
+        <div class="container contact-container">
+            
+            <div class="contact-details">
+                <h4 class="section-subtitle">Get in Touch</h4>
+                <h2 class="section-title left-align">We'd Love to Hear From You</h2>
+                <p class="mb-4">Whether you have questions about our menu, need to make a large reservation, or simply want to say hello, we are here for you.</p>
+
+                <div class="contact-info-boxes">
+                    <div class="contact-box">
+                        <div class="contact-icon"><i class="fas fa-map-marker-alt"></i></div>
+                        <div>
+                            <h3>Location</h3>
+                            <p>123 Culinary Avenue,<br>Food District, NY 10001</p>
+                        </div>
+                    </div>
+                    
+                    <div class="contact-box">
+                        <div class="contact-icon"><i class="fas fa-phone-alt"></i></div>
+                        <div>
+                            <h3>Phone</h3>
+                            <p>+1 (555) 123-4567<br>+1 (555) 987-6543</p>
+                            <a href="tel:+15551234567" class="call-btn"><i class="fas fa-phone"></i> Click to Call</a>
+                            <a href="https://wa.me/15551234567" target="_blank" class="whatsapp-btn"><i class="fab fa-whatsapp"></i> WhatsApp Us</a>
+                        </div>
+                    </div>
+                    
+                    <div class="contact-box">
+                        <div class="contact-icon"><i class="fas fa-envelope"></i></div>
+                        <div>
+                            <h3>Email Address</h3>
+                            <p>reservations@lumiererestaurant.com<br>info@lumiererestaurant.com</p>
+                        </div>
+                    </div>
+                    
+                    <div class="contact-box">
+                        <div class="contact-icon"><i class="fas fa-clock"></i></div>
+                        <div>
+                            <h3>Opening Hours</h3>
+                            <p>Mon-Thu: 11:00 AM - 10:00 PM<br>Fri-Sat: 11:00 AM - 11:00 PM<br>Sun: 10:00 AM - 9:00 PM</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="map-col">
+                <div class="map-container">
+                    <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3022.6173570624022!2d-73.98785308459418!3d40.74844447932881!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x89c259a9b3117469%3A0xd134e199a405a163!2sEmpire%20State%20Building!5e0!3m2!1sen!2sus!4v1680000000000!5m2!1sen!2sus" width="100%" height="100%" style="border:0;" allowfullscreen="" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>
+                </div>
+            </div>
+
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container footer-grid">
+            <div class="footer-col brand-col">
+                <a href="index.html" class="footer-logo">Lumière</a>
+                <p class="footer-about">A premium dining destination offering exquisite culinary creations in a sophisticated and cozy atmosphere.</p>
+                <div class="social-links">
+                    <a href="#"><i class="fab fa-facebook-f"></i></a>
+                    <a href="#"><i class="fab fa-instagram"></i></a>
+                    <a href="#"><i class="fab fa-twitter"></i></a>
+                </div>
+            </div>
+            
+            <div class="footer-col">
+                <h4 class="footer-title">Quick Links</h4>
+                <ul class="footer-links">
+                    <li><a href="index.html">Home</a></li>
+                    <li><a href="menu.html">Our Menu</a></li>
+                    <li><a href="about.html">About Us</a></li>
+                    <li><a href="gallery.html">Gallery</a></li>
+                    <li><a href="reservation.html">Book a Table</a></li>
+                </ul>
+            </div>
+            
+            <div class="footer-col">
+                <h4 class="footer-title">Contact Info</h4>
+                <ul class="footer-contact">
+                    <li><i class="fas fa-map-marker-alt"></i> 123 Culinary Avenue, Food District, NY 10001</li>
+                    <li><i class="fas fa-phone-alt"></i> +1 (555) 123-4567</li>
+                    <li><i class="fas fa-envelope"></i> reservations@lumiererestaurant.com</li>
+                </ul>
+            </div>
+
+            <div class="footer-col">
+                <h4 class="footer-title">Opening Hours</h4>
+                <ul class="footer-hours">
+                    <li><span>Mon - Thu:</span> 11:00 AM - 10:00 PM</li>
+                    <li><span>Fri - Sat:</span> 11:00 AM - 11:00 PM</li>
+                    <li><span>Sunday:</span> 10:00 AM - 9:00 PM</li>
+                </ul>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <div class="container">
+                <p>&copy; 2026 Lumière Restaurant. All Rights Reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Sticky WhatsApp & Booking -->
+    <a href="https://wa.me/15551234567" target="_blank" class="sticky-whatsapp" aria-label="Chat on WhatsApp">
+        <i class="fab fa-whatsapp"></i>
+    </a>
+    
+    <!-- JavaScript -->
+    <script src="script.js"></script>
+</body>
+</html>

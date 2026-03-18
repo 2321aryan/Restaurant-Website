@@ -1,0 +1,152 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Discover the story behind Lumière, our renowned chefs, and our welcoming dining atmosphere.">
+    <title>About Us | Lumière</title>
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,600;0,700;1,400&family=Poppins:wght@300;400;500;600&display=swap" rel="stylesheet">
+    <!-- Font Awesome -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <!-- Custom CSS -->
+    <link rel="stylesheet" href="style.css">
+    <style>
+        .chef-section { background-color: var(--bg-card); }
+        .chef-container { display: grid; grid-template-columns: 1fr 1fr; gap: 4rem; align-items: center; }
+        .chef-img-wrapper { position: relative; border-radius: 4px; overflow: hidden; box-shadow: 0 10px 30px rgba(0,0,0,0.5); }
+        .chef-badge { position: absolute; bottom: 20px; left: -20px; background-color: var(--primary-color); color: var(--bg-darker); padding: 1rem 2rem; border-radius: 4px; font-family: var(--font-heading); font-size: 1.2rem; font-weight: 600; box-shadow: 0 5px 15px rgba(203, 161, 83, 0.3); }
+        .signature { font-family: var(--font-heading); font-size: 2rem; color: var(--primary-color); font-style: italic; margin-top: 2rem; }
+        
+        @media (max-width: 992px) {
+            .chef-container { grid-template-columns: 1fr; }
+            .chef-img-col { order: -1; }
+            .chef-badge { left: 20px; }
+        }
+    </style>
+</head>
+<body>
+
+    <!-- Navigation -->
+    <header class="navbar" id="navbar">
+        <div class="container nav-container">
+            <a href="index.html" class="logo">Lumière</a>
+            <nav class="nav-links">
+                <ul class="nav-list">
+                    <li class="nav-item"><a href="index.html" class="nav-link">Home</a></li>
+                    <li class="nav-item"><a href="menu.html" class="nav-link">Menu</a></li>
+                    <li class="nav-item"><a href="about.html" class="nav-link active">About</a></li>
+                    <li class="nav-item"><a href="gallery.html" class="nav-link">Gallery</a></li>
+                    <li class="nav-item"><a href="contact.html" class="nav-link">Contact</a></li>
+                </ul>
+            </nav>
+            <div class="nav-actions">
+                <a href="reservation.html" class="btn btn-outline nav-btn">Book Table</a>
+                <div class="mobile-menu-toggle" id="mobile-menu-toggle"><i class="fas fa-bars"></i></div>
+            </div>
+        </div>
+    </header>
+
+    <!-- Page Header -->
+    <section class="page-header" style="background-image: url('images/ambiance.png');">
+        <div class="container text-center">
+            <h1 class="page-title">About Us</h1>
+            <div class="breadcrumb">Home / About</div>
+        </div>
+    </section>
+
+    <!-- Story Section -->
+    <section class="about-snippet">
+        <div class="container about-container">
+            <div class="about-text-col">
+                <h4 class="section-subtitle">The Beginning</h4>
+                <h2 class="section-title left-align">A Legacy of Fine Dining</h2>
+                <p>Founded in 2011, Lumière started with a simple vision: to create a dining experience that feels both luxurious and intimately comforting. Over the years, we have grown from a small neighborhood bistro to one of the city's most beloved fine dining establishments.</p>
+                <p>We source only the finest seasonal ingredients, partnering closely with local farmers and artisans who share our passion for quality. Every dish on our menu is a testament to our commitment to excellence, crafted with meticulous attention to detail.</p>
+                <div class="mt-4">
+                    <img src="images/dish_salmon.png" alt="Signature Dish" style="border-radius: 4px; box-shadow: 0 5px 20px rgba(0,0,0,0.3);">
+                </div>
+            </div>
+            <div class="about-image-col">
+                <div class="image-wrapper">
+                    <img src="images/hero_bg.png" alt="Restaurant Interior" class="about-img main-img" style="aspect-ratio: 3/4; object-fit: cover;">
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Chef Introduction -->
+    <section class="chef-section">
+        <div class="container chef-container">
+            <div class="chef-img-col">
+                <div class="chef-img-wrapper">
+                    <img src="images/dish_steak.png" alt="Chef's Masterpiece" class="about-img" style="aspect-ratio: 4/5; object-fit: cover;">
+                    <div class="chef-badge">Executive Chef<br>Alexander Wright</div>
+                </div>
+            </div>
+            <div class="chef-info-col">
+                <h4 class="section-subtitle">Meet The Mastermind</h4>
+                <h2 class="section-title left-align">Chef Alexander Wright</h2>
+                <p>With over two decades of culinary experience, Chef Alexander brings a wealth of knowledge and creativity to Lumière. Having trained in Michelin-starred restaurants across Paris and Tokyo, his approach to food blends classical French techniques with modern global influences.</p>
+                <p>"Cooking is not just about feeding people; it's about creating an emotional connection. We want our guests to feel the love and dedication poured into every plate," says Chef Alexander.</p>
+                <p>Under his leadership, Lumière has won numerous awards for culinary innovation and excellence in service.</p>
+                <div class="signature">A. Wright</div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container footer-grid">
+            <div class="footer-col brand-col">
+                <a href="index.html" class="footer-logo">Lumière</a>
+                <p class="footer-about">A premium dining destination offering exquisite culinary creations in a sophisticated and cozy atmosphere.</p>
+                <div class="social-links">
+                    <a href="#"><i class="fab fa-facebook-f"></i></a>
+                    <a href="#"><i class="fab fa-instagram"></i></a>
+                    <a href="#"><i class="fab fa-twitter"></i></a>
+                </div>
+            </div>
+            
+            <div class="footer-col">
+                <h4 class="footer-title">Quick Links</h4>
+                <ul class="footer-links">
+                    <li><a href="index.html">Home</a></li>
+                    <li><a href="menu.html">Our Menu</a></li>
+                    <li><a href="about.html">About Us</a></li>
+                    <li><a href="gallery.html">Gallery</a></li>
+                    <li><a href="reservation.html">Book a Table</a></li>
+                </ul>
+            </div>
+            
+            <div class="footer-col">
+                <h4 class="footer-title">Contact Info</h4>
+                <ul class="footer-contact">
+                    <li><i class="fas fa-map-marker-alt"></i> 123 Culinary Avenue, Food District, NY 10001</li>
+                    <li><i class="fas fa-phone-alt"></i> +1 (555) 123-4567</li>
+                    <li><i class="fas fa-envelope"></i> reservations@lumiererestaurant.com</li>
+                </ul>
+            </div>
+
+            <div class="footer-col">
+                <h4 class="footer-title">Opening Hours</h4>
+                <ul class="footer-hours">
+                    <li><span>Mon - Thu:</span> 11:00 AM - 10:00 PM</li>
+                    <li><span>Fri - Sat:</span> 11:00 AM - 11:00 PM</li>
+                    <li><span>Sunday:</span> 10:00 AM - 9:00 PM</li>
+                </ul>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <div class="container">
+                <p>&copy; 2026 Lumière Restaurant. All Rights Reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- JavaScript -->
+    <script src="script.js"></script>
+</body>
+</html>

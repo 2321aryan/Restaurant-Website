@@ -1,0 +1,251 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Explore our exquisite menu featuring Starters, Main Courses, Desserts, and Beverages.">
+    <title>Menu | Lumière</title>
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,600;0,700;1,400&family=Poppins:wght@300;400;500;600&display=swap" rel="stylesheet">
+    <!-- Font Awesome -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <!-- Custom CSS -->
+    <link rel="stylesheet" href="style.css">
+    <style>
+        .menu-category { margin-bottom: 4rem; }
+        .menu-category-title { font-size: 2.2rem; margin-bottom: 2rem; border-bottom: 1px solid rgba(203, 161, 83, 0.3); padding-bottom: 10px; color: var(--primary-color); }
+        .menu-list { display: grid; grid-template-columns: 1fr 1fr; gap: 2.5rem; }
+        .menu-item { display: flex; flex-direction: column; }
+        .menu-item-header { display: flex; justify-content: space-between; align-items: baseline; position: relative; margin-bottom: 0.5rem; }
+        .menu-item-header::before { content: ''; position: absolute; bottom: 5px; left: 0; right: 0; border-bottom: 1px dashed rgba(255,255,255,0.2); z-index: 0; }
+        .menu-item-name { font-size: 1.3rem; font-family: var(--font-heading); background-color: var(--bg-dark); padding-right: 15px; position: relative; z-index: 1; margin: 0; }
+        .menu-item-price { font-size: 1.2rem; font-weight: 600; color: var(--primary-color); background-color: var(--bg-dark); padding-left: 15px; position: relative; z-index: 1; }
+        .menu-item-desc { font-size: 0.95rem; color: var(--text-muted); }
+        @media (max-width: 768px) { .menu-list { grid-template-columns: 1fr; gap: 1.5rem; } }
+    </style>
+</head>
+<body>
+
+    <!-- Navigation -->
+    <header class="navbar" id="navbar">
+        <div class="container nav-container">
+            <a href="index.html" class="logo">Lumière</a>
+            <nav class="nav-links">
+                <ul class="nav-list">
+                    <li class="nav-item"><a href="index.html" class="nav-link">Home</a></li>
+                    <li class="nav-item"><a href="menu.html" class="nav-link active">Menu</a></li>
+                    <li class="nav-item"><a href="about.html" class="nav-link">About</a></li>
+                    <li class="nav-item"><a href="gallery.html" class="nav-link">Gallery</a></li>
+                    <li class="nav-item"><a href="contact.html" class="nav-link">Contact</a></li>
+                </ul>
+            </nav>
+            <div class="nav-actions">
+                <a href="reservation.html" class="btn btn-outline nav-btn">Book Table</a>
+                <div class="mobile-menu-toggle" id="mobile-menu-toggle"><i class="fas fa-bars"></i></div>
+            </div>
+        </div>
+    </header>
+
+    <!-- Page Header -->
+    <section class="page-header" style="background-image: url('images/hero_bg.png');">
+        <div class="container text-center">
+            <h1 class="page-title">Our Menu</h1>
+            <div class="breadcrumb">Home / Menu</div>
+        </div>
+    </section>
+
+    <!-- Menu Section -->
+    <section class="menu-content">
+        <div class="container">
+            <!-- Starters -->
+            <div class="menu-category">
+                <h2 class="menu-category-title text-center">Starters</h2>
+                <div class="menu-list">
+                    <div class="menu-item">
+                        <div class="menu-item-header">
+                            <h3 class="menu-item-name">Truffle Arancini</h3>
+                            <span class="menu-item-price">$14</span>
+                        </div>
+                        <p class="menu-item-desc">Crispy risotto balls filled with wild mushrooms and mozzarella, served with garlic aioli.</p>
+                    </div>
+                    <div class="menu-item">
+                        <div class="menu-item-header">
+                            <h3 class="menu-item-name">Beef Carpaccio</h3>
+                            <span class="menu-item-price">$18</span>
+                        </div>
+                        <p class="menu-item-desc">Thinly sliced prime beef, arugula, shaved parmesan, capers, and truffle oil.</p>
+                    </div>
+                    <div class="menu-item">
+                        <div class="menu-item-header">
+                            <h3 class="menu-item-name">Seared Scallops</h3>
+                            <span class="menu-item-price">$22</span>
+                        </div>
+                        <p class="menu-item-desc">Jumbo scallops with cauliflower purée, crispy bacon, and herb oil.</p>
+                    </div>
+                    <div class="menu-item">
+                        <div class="menu-item-header">
+                            <h3 class="menu-item-name">French Onion Soup</h3>
+                            <span class="menu-item-price">$12</span>
+                        </div>
+                        <p class="menu-item-desc">Rich beef broth, caramelized onions, gruyère cheese crouton.</p>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Main Course -->
+            <div class="menu-category">
+                <h2 class="menu-category-title text-center">Main Course</h2>
+                <div class="menu-list">
+                    <div class="menu-item">
+                        <div class="menu-item-header">
+                            <h3 class="menu-item-name">Wagyu Ribeye Steak</h3>
+                            <span class="menu-item-price">$45</span>
+                        </div>
+                        <p class="menu-item-desc">Prime wagyu beef with truffle mashed potatoes, seasonal asparagus, and red wine reduction.</p>
+                    </div>
+                    <div class="menu-item">
+                        <div class="menu-item-header">
+                            <h3 class="menu-item-name">Pan-Seared King Salmon</h3>
+                            <span class="menu-item-price">$32</span>
+                        </div>
+                        <p class="menu-item-desc">Wild-caught salmon fillet resting on wild mushroom risotto with lemon butter sauce.</p>
+                    </div>
+                    <div class="menu-item">
+                        <div class="menu-item-header">
+                            <h3 class="menu-item-name">Herb Crusted Lamb Rack</h3>
+                            <span class="menu-item-price">$38</span>
+                        </div>
+                        <p class="menu-item-desc">New Zealand lamb served with sweet potato mash, baby carrots, and mint infused gravy.</p>
+                    </div>
+                    <div class="menu-item">
+                        <div class="menu-item-header">
+                            <h3 class="menu-item-name">Truffle Mushroom Risotto</h3>
+                            <span class="menu-item-price">$26</span>
+                        </div>
+                        <p class="menu-item-desc">Arborio rice, assorted wild mushrooms, parmesan cheese, finished with white truffle oil. (V)</p>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Desserts -->
+            <div class="menu-category">
+                <h2 class="menu-category-title text-center">Desserts</h2>
+                <div class="menu-list">
+                    <div class="menu-item">
+                        <div class="menu-item-header">
+                            <h3 class="menu-item-name">Golden Chocolate Dome</h3>
+                            <span class="menu-item-price">$18</span>
+                        </div>
+                        <p class="menu-item-desc">Decadent dark chocolate mousse with a molten raspberry center, topped with 24k edible gold leaf.</p>
+                    </div>
+                    <div class="menu-item">
+                        <div class="menu-item-header">
+                            <h3 class="menu-item-name">Classic Tiramisu</h3>
+                            <span class="menu-item-price">$14</span>
+                        </div>
+                        <p class="menu-item-desc">Espresso-soaked ladyfingers mascarpone cream, dusted with premium cocoa.</p>
+                    </div>
+                    <div class="menu-item">
+                        <div class="menu-item-header">
+                            <h3 class="menu-item-name">Crème Brûlée</h3>
+                            <span class="menu-item-price">$12</span>
+                        </div>
+                        <p class="menu-item-desc">Madagascar vanilla bean custard with a caramelized sugar crust and fresh berries.</p>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Beverages -->
+            <div class="menu-category">
+                <h2 class="menu-category-title text-center">Beverages</h2>
+                <div class="menu-list">
+                    <div class="menu-item">
+                        <div class="menu-item-header">
+                            <h3 class="menu-item-name">Signature Cocktail - Lumière Spritz</h3>
+                            <span class="menu-item-price">$16</span>
+                        </div>
+                        <p class="menu-item-desc">Prosecco, elderflower liqueur, sparkling water, fresh mint and lime.</p>
+                    </div>
+                    <div class="menu-item">
+                        <div class="menu-item-header">
+                            <h3 class="menu-item-name">Premium Red Wine (Glass)</h3>
+                            <span class="menu-item-price">$14</span>
+                        </div>
+                        <p class="menu-item-desc">Cabernet Sauvignon, Napa Valley.</p>
+                    </div>
+                    <div class="menu-item">
+                        <div class="menu-item-header">
+                            <h3 class="menu-item-name">Artisanal Sparkling Water</h3>
+                            <span class="menu-item-price">$8</span>
+                        </div>
+                        <p class="menu-item-desc">Sourced from the Italian Alps (750ml).</p>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="text-center mt-4">
+                <a href="reservation.html" class="btn btn-primary btn-large">Book Your Table</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container footer-grid">
+            <div class="footer-col brand-col">
+                <a href="index.html" class="footer-logo">Lumière</a>
+                <p class="footer-about">A premium dining destination offering exquisite culinary creations in a sophisticated and cozy atmosphere.</p>
+                <div class="social-links">
+                    <a href="#"><i class="fab fa-facebook-f"></i></a>
+                    <a href="#"><i class="fab fa-instagram"></i></a>
+                    <a href="#"><i class="fab fa-twitter"></i></a>
+                </div>
+            </div>
+            
+            <div class="footer-col">
+                <h4 class="footer-title">Quick Links</h4>
+                <ul class="footer-links">
+                    <li><a href="index.html">Home</a></li>
+                    <li><a href="menu.html">Our Menu</a></li>
+                    <li><a href="about.html">About Us</a></li>
+                    <li><a href="gallery.html">Gallery</a></li>
+                    <li><a href="reservation.html">Book a Table</a></li>
+                </ul>
+            </div>
+            
+            <div class="footer-col">
+                <h4 class="footer-title">Contact Info</h4>
+                <ul class="footer-contact">
+                    <li><i class="fas fa-map-marker-alt"></i> 123 Culinary Avenue, Food District, NY 10001</li>
+                    <li><i class="fas fa-phone-alt"></i> +1 (555) 123-4567</li>
+                    <li><i class="fas fa-envelope"></i> reservations@lumiererestaurant.com</li>
+                </ul>
+            </div>
+
+            <div class="footer-col">
+                <h4 class="footer-title">Opening Hours</h4>
+                <ul class="footer-hours">
+                    <li><span>Mon - Thu:</span> 11:00 AM - 10:00 PM</li>
+                    <li><span>Fri - Sat:</span> 11:00 AM - 11:00 PM</li>
+                    <li><span>Sunday:</span> 10:00 AM - 9:00 PM</li>
+                </ul>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <div class="container">
+                <p>&copy; 2026 Lumière Restaurant. All Rights Reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Sticky WhatsApp & Booking -->
+    <a href="https://wa.me/15551234567" target="_blank" class="sticky-whatsapp" aria-label="Chat on WhatsApp">
+        <i class="fab fa-whatsapp"></i>
+    </a>
+    
+    <!-- JavaScript -->
+    <script src="script.js"></script>
+</body>
+</html>

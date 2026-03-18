@@ -1,0 +1,157 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="View our stunning gallery of exquisite dishes and beautiful restaurant interiors.">
+    <title>Gallery | Lumière</title>
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,600;0,700;1,400&family=Poppins:wght@300;400;500;600&display=swap" rel="stylesheet">
+    <!-- Font Awesome -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <!-- Custom CSS -->
+    <link rel="stylesheet" href="style.css">
+    <style>
+        .gallery-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 1.5rem; }
+        .gallery-item { position: relative; overflow: hidden; border-radius: 4px; aspect-ratio: 1; cursor: pointer; }
+        .gallery-img { width: 100%; height: 100%; object-fit: cover; transition: all 0.5s ease; }
+        .gallery-overlay { position: absolute; top: 0; left: 0; width: 100%; height: 100%; background: rgba(10,10,10,0.6); display: flex; align-items: center; justify-content: center; opacity: 0; transition: var(--transition-smooth); }
+        .gallery-icon { color: var(--primary-color); font-size: 2rem; transform: scale(0); transition: all 0.4s cubic-bezier(0.175, 0.885, 0.32, 1.275); }
+        
+        .gallery-item:hover .gallery-img { transform: scale(1.1); }
+        .gallery-item:hover .gallery-overlay { opacity: 1; }
+        .gallery-item:hover .gallery-icon { transform: scale(1); }
+
+        .gallery-item.large { grid-column: span 2; grid-row: span 2; aspect-ratio: auto; }
+        
+        @media (max-width: 992px) {
+            .gallery-grid { grid-template-columns: repeat(2, 1fr); }
+            .gallery-item.large { grid-column: span 1; grid-row: span 1; aspect-ratio: 1; }
+        }
+        @media (max-width: 768px) {
+            .gallery-grid { grid-template-columns: 1fr; }
+        }
+    </style>
+</head>
+<body>
+
+    <!-- Navigation -->
+    <header class="navbar" id="navbar">
+        <div class="container nav-container">
+            <a href="index.html" class="logo">Lumière</a>
+            <nav class="nav-links">
+                <ul class="nav-list">
+                    <li class="nav-item"><a href="index.html" class="nav-link">Home</a></li>
+                    <li class="nav-item"><a href="menu.html" class="nav-link">Menu</a></li>
+                    <li class="nav-item"><a href="about.html" class="nav-link">About</a></li>
+                    <li class="nav-item"><a href="gallery.html" class="nav-link active">Gallery</a></li>
+                    <li class="nav-item"><a href="contact.html" class="nav-link">Contact</a></li>
+                </ul>
+            </nav>
+            <div class="nav-actions">
+                <a href="reservation.html" class="btn btn-outline nav-btn">Book Table</a>
+                <div class="mobile-menu-toggle" id="mobile-menu-toggle"><i class="fas fa-bars"></i></div>
+            </div>
+        </div>
+    </header>
+
+    <!-- Page Header -->
+    <section class="page-header" style="background-image: url('images/hero_bg.png');">
+        <div class="container text-center">
+            <h1 class="page-title">Gallery</h1>
+            <div class="breadcrumb">Home / Gallery</div>
+        </div>
+    </section>
+
+    <!-- Gallery Section -->
+    <section class="gallery-section">
+        <div class="container">
+            <div class="text-center mb-4">
+                <h4 class="section-subtitle">Moments & Memories</h4>
+                <h2 class="section-title">A Visual Feast</h2>
+            </div>
+            
+            <div class="gallery-grid">
+                <div class="gallery-item large">
+                    <img src="images/ambiance.png" alt="Ambiance" class="gallery-img">
+                    <div class="gallery-overlay"><i class="fas fa-search-plus gallery-icon"></i></div>
+                </div>
+                <div class="gallery-item">
+                    <img src="images/dish_steak.png" alt="Wagyu Steak" class="gallery-img">
+                    <div class="gallery-overlay"><i class="fas fa-search-plus gallery-icon"></i></div>
+                </div>
+                <div class="gallery-item">
+                    <img src="images/dish_salmon.png" alt="Salmon" class="gallery-img">
+                    <div class="gallery-overlay"><i class="fas fa-search-plus gallery-icon"></i></div>
+                </div>
+                <div class="gallery-item">
+                    <img src="images/dish_dessert.png" alt="Dessert" class="gallery-img">
+                    <div class="gallery-overlay"><i class="fas fa-search-plus gallery-icon"></i></div>
+                </div>
+                <div class="gallery-item">
+                    <img src="images/hero_bg.png" alt="Restaurant View" class="gallery-img">
+                    <div class="gallery-overlay"><i class="fas fa-search-plus gallery-icon"></i></div>
+                </div>
+            </div>
+
+            <div class="text-center mt-4 pt-4">
+                <a href="https://instagram.com" target="_blank" class="btn btn-outline"><i class="fab fa-instagram mr-2" style="margin-right: 8px;"></i> Follow us on Instagram</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container footer-grid">
+            <div class="footer-col brand-col">
+                <a href="index.html" class="footer-logo">Lumière</a>
+                <p class="footer-about">A premium dining destination offering exquisite culinary creations in a sophisticated and cozy atmosphere.</p>
+                <div class="social-links">
+                    <a href="#"><i class="fab fa-facebook-f"></i></a>
+                    <a href="#"><i class="fab fa-instagram"></i></a>
+                    <a href="#"><i class="fab fa-twitter"></i></a>
+                </div>
+            </div>
+            
+            <div class="footer-col">
+                <h4 class="footer-title">Quick Links</h4>
+                <ul class="footer-links">
+                    <li><a href="index.html">Home</a></li>
+                    <li><a href="menu.html">Our Menu</a></li>
+                    <li><a href="about.html">About Us</a></li>
+                    <li><a href="gallery.html">Gallery</a></li>
+                    <li><a href="reservation.html">Book a Table</a></li>
+                </ul>
+            </div>
+            
+            <div class="footer-col">
+                <h4 class="footer-title">Contact Info</h4>
+                <ul class="footer-contact">
+                    <li><i class="fas fa-map-marker-alt"></i> 123 Culinary Avenue, Food District, NY 10001</li>
+                    <li><i class="fas fa-phone-alt"></i> +1 (555) 123-4567</li>
+                    <li><i class="fas fa-envelope"></i> reservations@lumiererestaurant.com</li>
+                </ul>
+            </div>
+
+            <div class="footer-col">
+                <h4 class="footer-title">Opening Hours</h4>
+                <ul class="footer-hours">
+                    <li><span>Mon - Thu:</span> 11:00 AM - 10:00 PM</li>
+                    <li><span>Fri - Sat:</span> 11:00 AM - 11:00 PM</li>
+                    <li><span>Sunday:</span> 10:00 AM - 9:00 PM</li>
+                </ul>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <div class="container">
+                <p>&copy; 2026 Lumière Restaurant. All Rights Reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- JavaScript -->
+    <script src="script.js"></script>
+</body>
+</html>

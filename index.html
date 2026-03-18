@@ -1,0 +1,264 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Experience the finest dining at our premium restaurant. Book a table today for an unforgettable culinary journey.">
+    <meta name="keywords" content="restaurant near me, best restaurant, food near me, dine-in restaurant, family restaurant">
+    <title>Lumière | Premium Fine Dining</title>
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,600;0,700;1,400&family=Poppins:wght@300;400;500;600&display=swap" rel="stylesheet">
+    <!-- Font Awesome for Icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <!-- Custom CSS -->
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <!-- Navigation -->
+    <header class="navbar" id="navbar">
+        <div class="container nav-container">
+            <a href="index.html" class="logo">Lumière</a>
+            
+            <nav class="nav-links">
+                <ul class="nav-list">
+                    <li class="nav-item"><a href="index.html" class="nav-link active">Home</a></li>
+                    <li class="nav-item"><a href="menu.html" class="nav-link">Menu</a></li>
+                    <li class="nav-item"><a href="about.html" class="nav-link">About</a></li>
+                    <li class="nav-item"><a href="gallery.html" class="nav-link">Gallery</a></li>
+                    <li class="nav-item"><a href="contact.html" class="nav-link">Contact</a></li>
+                </ul>
+            </nav>
+
+            <div class="nav-actions">
+                <a href="reservation.html" class="btn btn-outline nav-btn">Book Table</a>
+                <div class="mobile-menu-toggle" id="mobile-menu-toggle">
+                    <i class="fas fa-bars"></i>
+                </div>
+            </div>
+        </div>
+    </header>
+
+    <!-- Hero Section -->
+    <section class="hero" id="home">
+        <div class="hero-overlay"></div>
+        <div class="container hero-content">
+            <h1 class="hero-title">Experience the Taste of Perfection</h1>
+            <p class="hero-subtitle">Delicious food, warm ambiance, and an unforgettable dining experience.</p>
+            <div class="hero-buttons">
+                <a href="menu.html" class="btn btn-primary">View Menu</a>
+                <a href="reservation.html" class="btn btn-outline cta-pulse">Book Table</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- About Snippet -->
+    <section class="about-snippet" id="about">
+        <div class="container about-container">
+            <div class="about-image-col">
+                <div class="image-wrapper">
+                    <!-- Image will be updated -->
+                    <img src="images/ambiance.png" alt="Restaurant Ambiance" class="about-img main-img">
+                    <div class="experience-badge">
+                        <span class="years">15+</span>
+                        <span class="text">Years of<br>Excellence</span>
+                    </div>
+                </div>
+            </div>
+            <div class="about-text-col">
+                <h4 class="section-subtitle">Our Story</h4>
+                <h2 class="section-title left-align">A Culinary Journey Like No Other</h2>
+                <p>Welcome to Lumière, where passion for food meets elegant dining. We believe in crafting dishes that not only tantalize your taste buds but also create lasting memories. Our chefs meticulously select the finest, freshest ingredients to bring you a menu inspired by both local traditions and global culinary innovations.</p>
+                <p>Whether you're joining us for a romantic evening or a celebratory family dinner, we promise an atmosphere of warmth and sophistication.</p>
+                <a href="about.html" class="btn btn-outline mt-3">Read More</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Featured Dishes -->
+    <section class="featured-dishes bg-alt" id="featured">
+        <div class="container">
+            <h4 class="section-subtitle text-center">Chef's Specials</h4>
+            <h2 class="section-title text-center">Featured Dishes</h2>
+            
+            <div class="dishes-grid">
+                <!-- Dish 1 -->
+                <div class="dish-card">
+                    <div class="dish-img-wrapper">
+                        <img src="images/dish_steak.png" alt="Gourmet Steak" class="dish-img">
+                        <div class="dish-price">$45</div>
+                    </div>
+                    <div class="dish-info">
+                        <h3 class="dish-name">Wagyu Ribeye Steak</h3>
+                        <p class="dish-desc">Prime wagyu beef with truffle mashed potatoes, seasonal asparagus, and red wine reduction.</p>
+                    </div>
+                </div>
+
+                <!-- Dish 2 -->
+                <div class="dish-card">
+                    <div class="dish-img-wrapper">
+                        <img src="images/dish_salmon.png" alt="Pan Seared Salmon" class="dish-img">
+                        <div class="dish-price">$32</div>
+                    </div>
+                    <div class="dish-info">
+                        <h3 class="dish-name">Pan-Seared King Salmon</h3>
+                        <p class="dish-desc">Wild-caught salmon fillet resting on wild mushroom risotto with lemon butter sauce.</p>
+                    </div>
+                </div>
+
+                <!-- Dish 3 -->
+                <div class="dish-card">
+                    <div class="dish-img-wrapper">
+                        <img src="images/dish_dessert.png" alt="Chocolate Dome Dessert" class="dish-img">
+                        <div class="dish-price">$18</div>
+                    </div>
+                    <div class="dish-info">
+                        <h3 class="dish-name">Golden Chocolate Dome</h3>
+                        <p class="dish-desc">Decadent dark chocolate mousse with a molten raspberry center, topped with 24k edible gold leaf.</p>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="text-center mt-4">
+                <a href="menu.html" class="btn btn-primary">Explore Full Menu</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Why Choose Us -->
+    <section class="why-choose-us" id="features">
+        <div class="container">
+            <h2 class="section-title text-center">Why Choose Us</h2>
+            <div class="features-grid">
+                <div class="feature-box">
+                    <div class="feature-icon">
+                        <i class="fas fa-leaf"></i>
+                    </div>
+                    <h3 class="feature-title">Fresh Ingredients</h3>
+                    <p class="feature-desc">We source only the freshest organic produce and highest quality proteins directly from local farms and trusted suppliers.</p>
+                </div>
+                
+                <div class="feature-box">
+                    <div class="feature-icon">
+                        <i class="fas fa-utensils"></i>
+                    </div>
+                    <h3 class="feature-title">Expert Chefs</h3>
+                    <p class="feature-desc">Our kitchen is led by award-winning chefs with decades of international fine dining experience.</p>
+                </div>
+                
+                <div class="feature-box">
+                    <div class="feature-icon">
+                        <i class="fas fa-glass-cheers"></i>
+                    </div>
+                    <h3 class="feature-title">Cozy Atmosphere</h3>
+                    <p class="feature-desc">Designed to provide a luxurious yet comfortable ambiance, perfect for romantic dinners and family celebrations.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Testimonials -->
+    <section class="testimonials bg-alt" id="reviews">
+        <div class="container">
+            <h4 class="section-subtitle text-center">Reviews</h4>
+            <h2 class="section-title text-center">What Our Guests Say</h2>
+            
+            <div class="testimonials-slider">
+                <div class="testimonial-card">
+                    <div class="stars">
+                        <i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i>
+                    </div>
+                    <p class="review-text">"An absolute masterpiece of a dining experience! The wagyu steak was cooked to perfection, and the service was impeccable. Highly recommend for any special occasion."</p>
+                    <div class="reviewer">
+                        <div class="reviewer-info">
+                            <h4 class="name">Sarah Jenkins</h4>
+                            <p class="type">Food Critic</p>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="testimonial-card">
+                    <div class="stars">
+                        <i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i>
+                    </div>
+                    <p class="review-text">"The ambiance is stunning. It feels like you've been transported to a 5-star restaurant in Paris. We celebrated our anniversary here and it was magical."</p>
+                    <div class="reviewer">
+                        <div class="reviewer-info">
+                            <h4 class="name">Michael & Emily</h4>
+                            <p class="type">Local Diners</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- CTA Section -->
+    <section class="cta-section">
+        <div class="container cta-container">
+            <h2 class="cta-title">Ready for an Unforgettable Dining Experience?</h2>
+            <p class="cta-desc">Join us tonight and discover why we are the best restaurant in town.</p>
+            <a href="reservation.html" class="btn btn-primary btn-large">Reserve Your Table Now</a>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container footer-grid">
+            <div class="footer-col brand-col">
+                <a href="index.html" class="footer-logo">Lumière</a>
+                <p class="footer-about">A premium dining destination offering exquisite culinary creations in a sophisticated and cozy atmosphere.</p>
+                <div class="social-links">
+                    <a href="#"><i class="fab fa-facebook-f"></i></a>
+                    <a href="#"><i class="fab fa-instagram"></i></a>
+                    <a href="#"><i class="fab fa-twitter"></i></a>
+                </div>
+            </div>
+            
+            <div class="footer-col">
+                <h4 class="footer-title">Quick Links</h4>
+                <ul class="footer-links">
+                    <li><a href="index.html">Home</a></li>
+                    <li><a href="menu.html">Our Menu</a></li>
+                    <li><a href="about.html">About Us</a></li>
+                    <li><a href="gallery.html">Gallery</a></li>
+                    <li><a href="reservation.html">Book a Table</a></li>
+                </ul>
+            </div>
+            
+            <div class="footer-col">
+                <h4 class="footer-title">Contact Info</h4>
+                <ul class="footer-contact">
+                    <li><i class="fas fa-map-marker-alt"></i> 123 Culinary Avenue, Food District, NY 10001</li>
+                    <li><i class="fas fa-phone-alt"></i> +1 (555) 123-4567</li>
+                    <li><i class="fas fa-envelope"></i> reservations@lumiererestaurant.com</li>
+                </ul>
+            </div>
+
+            <div class="footer-col">
+                <h4 class="footer-title">Opening Hours</h4>
+                <ul class="footer-hours">
+                    <li><span>Mon - Thu:</span> 11:00 AM - 10:00 PM</li>
+                    <li><span>Fri - Sat:</span> 11:00 AM - 11:00 PM</li>
+                    <li><span>Sunday:</span> 10:00 AM - 9:00 PM</li>
+                </ul>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <div class="container">
+                <p>&copy; 2026 Lumière Restaurant. All Rights Reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Sticky WhatsApp & Booking -->
+    <a href="https://wa.me/15551234567" target="_blank" class="sticky-whatsapp" aria-label="Chat on WhatsApp">
+        <i class="fab fa-whatsapp"></i>
+    </a>
+    
+    <!-- JavaScript -->
+    <script src="script.js"></script>
+</body>
+</html>
